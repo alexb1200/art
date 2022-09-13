@@ -1,4 +1,9 @@
+
 header:
+  - title: Home
+    url: https://alexb1200.github.io/
+  - title: Blog
+    url: https://alexb1200.github.io/blog
   - titles:
       # @start locale config
       en      : &EN       Archive
@@ -50,3 +55,4 @@ header:
       tr      : &TR       Hakkında
       # @end locale config
     url: /about.html
+  
